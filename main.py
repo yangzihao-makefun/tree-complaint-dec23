@@ -33,3 +33,5 @@ if __name__ == "__main__":
 
 # Revision pass Dec 23: read aloud as a tired tree; the water
 # bowl stays the grievance, output unchanged.
+# Tested Dec 23: entry.txt is 164 characters, inside the 200 cap,
+# and two runs write identical bytes.
